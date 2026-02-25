@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Raunak Dey 👋
 
-<!--
-**raunakdey-07/raunakdey-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Data Science student at **IIT Madras** and currently working as a **Research Consultant at WorldQuant**.
 
-Here are some ideas to get you started:
+I enjoy solving complex problems using **Data Science**, **Machine Learning**, and **Quantitative Research**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+- 🎯 Passionate about turning noisy data into clear, actionable insights
+- 🧠 Interested in rigorous analysis and research-driven problem solving
+- ⚽ Liverpool FC supporter
+- 📚 Avid reader
+- 🐶 Dog person
+
+---
+
+## Connect With Me
+
+- 🌐 Portfolio: [raunak-dey.vercel.app](https://raunak-dey.vercel.app/)
+
+---
+
+_Thanks for visiting my profile!_
