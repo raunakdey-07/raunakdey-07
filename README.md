@@ -8,17 +8,15 @@ I enjoy solving complex problems using **Data Science**, **Machine Learning**, a
 
 ## About Me
 
-- 🎯 Passionate about turning noisy data into clear, actionable insights
-- 🧠 Interested in rigorous analysis and research-driven problem solving
-- ⚽ Liverpool FC supporter
-- 📚 Avid reader
-- 🐶 Dog person
+- Passionate about turning noisy data into clear, actionable insights
+- Interested in rigorous analysis and research-driven problem solving
+- LFC supporter, Avid reader and a Dog person
 
 ---
 
 ## Connect With Me
 
-- 🌐 Portfolio: [raunak-dey.vercel.app](https://raunak-dey.vercel.app/)
+- Portfolio: [raunak-dey.vercel.app](https://raunak-dey.vercel.app/)
 
 ---
 
