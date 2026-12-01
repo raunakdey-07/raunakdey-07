@@ -1,6 +1,6 @@
 # Hi, I am Raunak Dey 👋
 
-I am a Data Science student at **IIT Madras** and currently working as a **Research Consultant at WorldQuant**.
+I am a Data Science student at **IIT Madras** and have worked as a **Research Consultant at WorldQuant**.
 
 I enjoy solving complex problems using **Data Science**, **Machine Learning**, and **Quantitative Research**.
 
