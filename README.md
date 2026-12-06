@@ -1,4 +1,4 @@
-# Raunak Dey
+# Hi, this is Raunak Dey 👋
 
 Data science student at IIT Madras. I build reliable AI systems: retrieval, memory and evaluation for LLM applications.
 
@@ -6,8 +6,8 @@ Data science student at IIT Madras. I build reliable AI systems: retrieval, memo
 - Kaggle Notebooks Master; I enter ML competitions solo.
 - Previously a quantitative research consultant at WorldQuant.
 
-Open to remote ML, data science and AI engineering roles.
+Open to ML, Data Science and AI Engineering roles.
 
 [Portfolio](https://raunak-dey.vercel.app) · [LinkedIn](https://www.linkedin.com/in/raunak-dey) · [Kaggle](https://www.kaggle.com/raunakdey07) · [Email](mailto:raunakdey.07@gmail.com)
 
-Off the keyboard: Liverpool fan, reader, dog person.
+Off the keyboard: Liverpool FC fan, reader, and a dog person.
