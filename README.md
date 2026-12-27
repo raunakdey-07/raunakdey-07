@@ -2,8 +2,9 @@
 
 Data Science student at IIT Madras. I build reliable AI systems: retrieval, memory and evaluation for LLM applications.
 
-- **[Verilore](https://verilore.vercel.app)**: a memory for AI that gives a model only the current, approved version of each fact, names the document behind it, and checks what the model wrote. Open source and on [PyPI](https://pypi.org/project/verilore/).
-- **[Fin-alysis](https://fin-alysis.vercel.app)**: a stock research site that compares 2,600+ NSE companies with their own sectors and reads news tone with its own fine-tuned language model.
+- **[Verilore](https://verilore.vercel.app)**: a memory for AI that tracks which version of a document is current and names the source behind every line. Open source, on [PyPI](https://pypi.org/project/verilore/).
+- **[Fin-alysis](https://fin-alysis.vercel.app)**: stock research that compares 2,600+ NSE companies with their own sectors, and reads the news with [a language model I fine-tuned](https://huggingface.co/raunakdey-07/headline-tone).
+- **[CV-Embed](https://cv-embed.vercel.app)**: a resume builder that any site can embed with a 9.6 kB SDK.
 - Kaggle Notebooks Master; I enter ML competitions solo.
 - Previously a quantitative research consultant at WorldQuant.
 
