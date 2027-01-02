@@ -1,7 +1,7 @@
 # Hi, this is Raunak Dey 👋
 
 Data Science student at IIT Madras, working on retrieval, memory and evaluation for LLM applications.<br>
-Open to internships in ML, Data Science and AI Engineering.<br>
+Open to internships and roles in ML, Data Science and AI Engineering.<br>
 [Portfolio](https://raunak-dey.vercel.app) · [LinkedIn](https://www.linkedin.com/in/raunak-dey) · [Kaggle](https://www.kaggle.com/raunakdey07) · [Email](mailto:raunakdey.07@gmail.com)
 
 - **[Verilore](https://verilore.vercel.app)** ([PyPI](https://pypi.org/project/verilore/)): helps an AI work from the current version of your documents, with sources.
